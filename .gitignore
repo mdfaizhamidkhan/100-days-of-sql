@@ -1,0 +1,9 @@
+# ALLOW-LIST: this repo is public. Everything is ignored unless listed below.
+# Never add voice recordings, tools/voice/, reels/, scripts/ or CLAUDE.md here.
+/*
+!/.gitignore
+!/README.md
+!/datasets/
+!/sql/
+__pycache__/
+*.pyc
