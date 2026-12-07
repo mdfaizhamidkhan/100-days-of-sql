@@ -22,6 +22,7 @@ Then compare your output with `sql/day-01/expected_output.md`.
 | Day | Challenge | Files |
 |---|---|---|
 | 01 | Find the Top 10 Best-Selling Products | [sql/day-01](sql/day-01) |
+| 02 | Calculate Total Revenue | [sql/day-02](sql/day-02) |
 
 ## Data
 
